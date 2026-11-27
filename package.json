@@ -6,28 +6,41 @@
     "dev": "next dev -p 6342",
     "build": "next build",
     "start": "next start -p 6342",
-    "lint": "eslint ."
+    "lint": "eslint .",
+    "dev:vinext": "vite dev --port 3001",
+    "build:vinext": "vite build",
+    "start:vinext": "vite preview",
+    "deploy:vinext": "vinext-cloudflare deploy"
   },
   "dependencies": {
     "@fortawesome/fontawesome-svg-core": "^6.6.0",
     "@fortawesome/free-brands-svg-icons": "^6.6.0",
     "@fortawesome/free-solid-svg-icons": "^6.6.0",
     "@fortawesome/react-fontawesome": "^0.2.2",
+    "@vinext/cloudflare": "^1.5.0",
     "framer-motion": "^11.11.17",
-    "next": "^14.2.35",
+    "next": "^16.4.6",
     "nodemailer": "^10.1.0",
-    "react": "^18.3.1",
-    "react-dom": "^18.3.1"
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1"
   },
   "devDependencies": {
+    "@cloudflare/vite-plugin": "^2.0.0-rc.6",
     "@tailwindcss/postcss": "^4.0.0",
     "@types/node": "^20.14.9",
-    "@types/react": "^18.3.3",
-    "@types/react-dom": "^18.3.0",
-    "eslint": "^8.57.0",
-    "eslint-config-next": "^14.2.35",
+    "@types/react": "^19.3.3",
+    "@types/react-dom": "^19.3.0",
+    "@vitejs/plugin-react": "^6.3.0",
+    "@vitejs/plugin-rsc": "^0.5.39",
+    "cf": "^1.0.0-rc.6",
+    "eslint": "^9.39.5",
+    "eslint-config-next": "^16.4.6",
     "postcss": "^8.4.47",
+    "react-server-dom-webpack": "^19.3.1",
     "tailwindcss": "^4.0.0",
-    "typescript": "^5.5.4"
-  }
+    "typescript": "^5.5.4",
+    "vinext": "^1.4.7",
+    "vite": "^8.3.0"
+  },
+  "type": "module"
 }
