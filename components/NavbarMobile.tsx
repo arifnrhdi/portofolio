@@ -42,7 +42,7 @@ const NavbarMobile = () => {
     <motion.div
       initial={false}
       animate={{ y: isVisible ? 0 : 100 }}
-      transition={{ duration: reduceMotion ? 0 : 0.2, ease: [0.22, 1, 0.36, 1] }}
+      transition={{ duration: reduceMotion ? 0 : 0.7, ease: [0.22, 1, 0.36, 1] }}
       aria-hidden={!isVisible}
       style={{ pointerEvents: isVisible ? "auto" : "none" }}
       className="fixed right-0 bottom-5 left-0 z-50 flex justify-center lg:hidden"
