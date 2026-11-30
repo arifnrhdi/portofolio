@@ -2,6 +2,7 @@ import type { Metadata } from "next";
 import "./globals.css";
 import "@fortawesome/fontawesome-svg-core/styles.css";
 import { config } from "@fortawesome/fontawesome-svg-core";
+import ScrollEffects from "@/components/animations/ScrollEffects";
 
 // Prevent Font Awesome from injecting its own <style> tag on the client,
 // since we already import the CSS above (avoids a flash of unstyled icons).
@@ -31,7 +32,10 @@ export default function RootLayout({
           rel="stylesheet"
         />
       </head>
-      <body className="min-h-screen bg-[#FDF6EC] text-zinc-900">{children}</body>
+      <body className="min-h-screen bg-[#FDF6EC] text-zinc-900">
+        <ScrollEffects />
+        {children}
+      </body>
     </html>
   );
 }
